@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ipak yoʻli jamoaviy viktorinasi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"><i class="l"></i><i class="l"></i><i class="l"></i><i class="l"></i><i class="stars"></i><i id="orb"></i></div>
+<div id="walker" aria-hidden="true">🐪🐪🐪</div>
+<svg id="city" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <g class="sc"><!-- Buxoro -->
+    <polygon points="560,220 575,50 625,50 640,220"/><rect x="568" y="34" width="64" height="16"/><polygon points="572,34 600,4 628,34"/>
+    <path d="M330,220 L330,150 A70,70 0 0 1 470,150 L470,220Z"/><path d="M700,220 L700,165 A60,60 0 0 1 820,165 L820,220Z"/>
+  </g>
+  <g class="sc"><!-- Samarqand -->
+    <rect x="330" y="130" width="150" height="90"/><path d="M360,130 A45,45 0 0 1 450,130Z"/>
+    <rect x="530" y="95" width="140" height="125"/><path d="M540,95 A60,60 0 0 1 660,95Z"/>
+    <rect x="720" y="130" width="150" height="90"/><path d="M750,130 A45,45 0 0 1 840,130Z"/>
+    <rect x="300" y="60" width="22" height="160"/><rect x="878" y="60" width="22" height="160"/>
+  </g>
+  <g class="sc"><!-- Xiva -->
+    <rect x="540" y="85" width="120" height="135"/><path d="M540,85 A60,22 0 0 1 660,85Z"/>
+    <line x1="0" y1="176" x2="1200" y2="176" stroke-width="18" stroke-dasharray="24 14"/><rect x="0" y="185" width="1200" height="35"/>
+  </g>
+  <g class="sc"><!-- Toshkent -->
+    <polygon points="593,220 600,70 607,220"/><ellipse cx="600" cy="100" rx="30" ry="11"/><rect x="598" y="0" width="4" height="70"/>
+    <rect x="360" y="150" width="60" height="70"/><rect x="430" y="120" width="50" height="100"/><rect x="720" y="135" width="55" height="85"/><rect x="790" y="160" width="70" height="60"/>
+  </g>
+</svg>
+
+<main>
+  <section id="start">
+    <svg class="star" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="#e0b04a" stroke-width="2.5"><rect x="16" y="16" width="48" height="48"/><rect x="16" y="16" width="48" height="48" transform="rotate(45 40 40)"/><circle cx="40" cy="40" r="9"/></g></svg>
+    <h1>Ipak yoʻli jamoaviy viktorinasi</h1>
+    <p>Jamoalar navbat bilan javob beradi. Har bir savolga 45 soniya, toʻgʻri javob 10 ball. Tong Buxorodan tun Toshkentgacha boruvchi karvon yoʻlida eng bilimdon jamoa kim?</p>
+    <div class="pick"><button class="btn" data-n="3">3 jamoa</button><button class="btn" data-n="4">4 jamoa</button><button class="btn" data-n="5">5 jamoa</button></div>
+  </section>
+
+  <section id="game" hidden>
+    <div id="teams"></div>
+    <div class="meta"><span id="count"></span><span id="place"></span></div>
+    <div class="timer"><b id="sec">45</b><div class="bar"><i id="fill"></i></div></div>
+    <div class="card" id="card">
+      <div id="who"></div>
+      <h2 id="q"></h2>
+      <div id="opts"></div>
+      <p id="note"></p>
+      <button class="btn" id="next" hidden></button>
+    </div>
+  </section>
+
+  <section id="end" hidden>
+    <h1 id="win"></h1>
+    <div id="rows"></div>
+    <button class="btn" id="again">Qayta oʻynash</button>
+  </section>
+</main>
+<div id="turn" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
